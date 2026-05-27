@@ -7,14 +7,12 @@ Purpose:
 
 Inputs:
   - website: https://www.publix.com/
-  - zip: 33559
   - search_query: Organic Milk
   - product_name: Organic Valley Grassmilk Whole
   - sign_in: false
 
 Prompt:
-  Navigate to {{website}}. If prompted to select a store, set ZIP to {{zip}}.
-  Do not sign in. Use the site's search to look for "{{search_query}}" and
+  Navigate to {{website}}. Only navigate within the publix.com domain and its subpaths; do not open external sites. Do not sign in. Use the site's search to look for "{{search_query}}" and
   locate the product whose visible name matches "{{product_name}}". Add it to
   the cart (single quantity). Dismiss any popups or modals that block interaction.
   Return a JSON object documenting each action (navigate, set-store, search,
